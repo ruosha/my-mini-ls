@@ -32,7 +32,6 @@ static const struct opt opts[] = {
     {'R', recursion},
     {'l', show_long},
 };
-static void open_dir(const char *path);
 static void open_dir(const char *path)
 {
     DIR *dir = opendir(path);
